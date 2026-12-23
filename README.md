@@ -1,32 +1,42 @@
-# Victor Trip | codeReeaper | Brutal Type ⚡
+# Victor Andrade | codeReeaper ⚡
 
-Desenvolvedor web focado em soluções práticas, automações e sistemas internos que resolvem problemas reais.
+Programador na operação de leitura da Águas do Rio e desenvolvedor web. Construo sistemas, painéis e automações que resolvem problemas reais da operação e transformam dados em decisão.
+
+Comecei em campo, como leiturista, e hoje atuo com programação aplicada à operação: análise de dados, monitoramento de equipes e ferramentas internas. Essa vivência me ajuda a criar soluções pensando em quem usa, não só em quem desenvolve.
 
 ## 🚀 O que eu construo
 
-• Landing pages de alta conversão  
-• Sistemas web sob medida  
-• Automações para otimizar processos empresariais  
-• Painéis de gestão e monitoramento  
+- Sistemas web e painéis de monitoramento
+- Automações para otimizar processos operacionais
+- Análises e relatórios a partir de planilhas e bases operacionais
+- Produtos digitais próprios, do conceito ao deploy
 
-Trabalho com:
-HTML • CSS • JavaScript • Python • Flask • MySQL • Firebase  
+## 🛠️ Stack
+
+**Web:** HTML • CSS • JavaScript (Vanilla JS) • GitHub • Netlify  
+**Dados e operação:** Python • Excel • Power BI / DAX • QGIS  
+**Estudando e evoluindo:** pentesting • automação de processos • produtos digitais
+
+## 📌 Projetos em destaque
+
+- **Nossa História** — produto de experiências românticas digitais personalizadas, com cartas, linha do tempo, fotos e mensagem surpresa. [Ver a demo](https://nossa-historia-demo.netlify.app)
+- **[Carta para Rapunzel](https://github.com/codeReeaper/carta_para_rapunzel)** — carta digital que deu origem ao Nossa História.
+- **[Análise de Leituras](https://github.com/codeReeaper/analise-leituras)** — sistema de análise de leituras a partir de Excel.
+- **[Consulta Comunidade](https://github.com/codeReeaper/consulta-comunidade)** — consulta web ligada à operação de leitura.
+- **[Unir PDFs](https://github.com/codeReeaper/unir_pdf-s)** — ferramenta própria para unir arquivos PDF sem depender de serviços pagos.
 
 ## 🧠 Atualmente focado em
 
-• Desenvolvimento de sistemas internos para empresas  
-• Automação de processos operacionais  
-• Estruturação de projetos escaláveis  
-• Evolução constante em JavaScript  
+- Evoluir como programador unindo operação, dados e desenvolvimento web
+- Construir produtos digitais próprios e renda extra com tecnologia
+- Automação responsável de processos, sempre dentro das diretrizes da empresa
+- Segurança da informação e pentesting
 
 ## ⚙️ Mentalidade
 
-Tecnologia não é só código — é estratégia, eficiência e impacto.
+Tecnologia não é só código: é estratégia, eficiência e impacto. Código bom resolve o problema; código excelente evita que o problema volte.
 
 ## 📫 Contato
 
-WhatsApp: (21) 98200-8221  
-
----
-
-> Código bom resolve problema. Código excelente evita que o problema volte.
+- Instagram: [@andradevixtor_](https://instagram.com/andradevixtor_)
+- WhatsApp: (21) 98200-8221
